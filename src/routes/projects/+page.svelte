@@ -2,7 +2,6 @@
 	interface Project {
 		title: string;
 		description: string;
-		image?: string;
 		links?: { label: string; url: string }[];
 	}
 
@@ -11,11 +10,15 @@
 			title: 'QSet',
 			description:
 				"My favourite project at the moment. It's used to resolve disputes when playing football.",
-			image: '/project-image.jpg',
 			links: [
 				{ label: 'Live Demo', url: 'https://qset.qballxi.com' },
 				{ label: 'Twitter', url: 'https://x.com/hiddenhenry/status/1894704565032714465' }
 			]
+		},
+		{
+			title: 'Listenfy',
+			description: 'A Discord bot that tracks users listening stats on Spotify & sends weekly reports.',
+			links: [{ label: 'Website', url: 'https://listenfy.henryihenacho.com' }]
 		}
 	];
 </script>
