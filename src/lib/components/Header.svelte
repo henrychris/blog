@@ -39,7 +39,7 @@
 	</div>
 
 	<!-- Desktop nav -->
-	<ul class="hidden gap-7 sm:flex">
+	<ul class="hidden gap-7 lg:flex">
 		<li class="hover:underline">
 			<a href={resolve(ROUTES.HOME)} class={isActive(ROUTES.HOME) ? 'underline' : ''}>Me</a>
 		</li>
@@ -67,7 +67,7 @@
 	</ul>
 
 	<!-- Mobile dropdown -->
-	<div class="relative sm:hidden">
+	<div class="relative lg:hidden">
 		<button class="relative p-2" aria-label="Open menu" onclick={() => (menuOpen = !menuOpen)}>
 			<div class="relative h-6 w-6">
 				<div
