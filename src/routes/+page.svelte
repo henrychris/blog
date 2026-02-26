@@ -12,7 +12,7 @@
 		<p class="text-sm italic">Product Engineer</p>
 	</div>
 
-	<div class="flex flex-col gap-2 text-base">
+	<div class="flex flex-col gap-5 text-base">
 		<p>
 			I'm a product engineer. I love all things technology, literature, videogames, animanga and
 			movies. Sports too - football and F1.

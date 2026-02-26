@@ -51,7 +51,7 @@
 	{/each}
 </svelte:head>
 
-<div class="mx-auto flex w-full max-w-7xl gap-8 px-4 sm:px-6 lg:px-8">
+<div class="mx-auto flex w-full max-w-7xl gap-8 p-4 sm:p-6 lg:p-8">
 	<article class="mx-auto flex w-full max-w-prose flex-col gap-4">
 		<div class="flex flex-col gap-1">
 			<h1 class="text-2xl font-bold break-words">{data.meta.title}</h1>
