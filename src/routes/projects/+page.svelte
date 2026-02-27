@@ -9,17 +9,21 @@
 		{
 			title: 'QSet',
 			description:
-				"My favourite project at the moment. It's used to resolve disputes when playing football.",
+				"A tool for managing football sets at drop-in sessions. Born from a real argument at a pitch in Gbagada, built overnight, and demoed the next day. Now live with 20+ weekly users and a growing list of shipped features.",
 			links: [
-				{ label: 'Live Demo', url: 'https://qset.qballxi.com' },
-				{ label: 'Twitter', url: 'https://x.com/hiddenhenry/status/1894704565032714465' }
+				{ label: 'Website', url: 'https://qset.qballxi.com' },
+				{ label: 'Twitter', url: 'https://x.com/hiddenhenry/status/1894704565032714465' },
+				{ label: 'Read More', url: 'https://henryihenacho.com/writing/qset' }
 			]
 		},
 		{
 			title: 'Listenfy',
 			description:
-				'A Discord bot that tracks users listening stats on Spotify & sends weekly reports.',
-			links: [{ label: 'Website', url: 'https://listenfy.henryihenacho.com' }]
+				'A Discord bot that tracks Spotify listening stats and sends weekly reports to your server. Built after a friend group complained there was no way to see who had the best music taste. Survived two Spotify API curveballs mid-build.',
+			links: [
+				{ label: 'Website', url: 'https://listenfy.henryihenacho.com' },
+				{ label: 'Read More', url: 'https://henryihenacho.com/writing/listenfy' }
+			]
 		}
 	];
 </script>
