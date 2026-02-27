@@ -4,6 +4,7 @@
 	import { resolve } from '$app/paths';
 	import { ROUTES, type Route } from '$lib/constants/routes';
 	import { IMAGES } from '$lib/constants/images';
+	import Resume from './Resume.svelte';
 
 	let menuOpen = $state(false);
 	let currentPath = $derived(page.url.pathname);
@@ -59,7 +60,9 @@
 			</a>
 		</li>
 		<li class="hover:underline">
-			<a href={resolve(ROUTES.RESUME)} class={isActive(ROUTES.RESUME) ? 'underline' : ''}>Resume</a>
+			<a href={resolve(ROUTES.RESUME)} class={isActive(ROUTES.RESUME) ? 'underline' : ''}>
+				<Resume />
+			</a>
 		</li>
 		<li class="hover:underline">
 			<a href={resolve(ROUTES.MEDIA)} class={isActive(ROUTES.MEDIA) ? 'underline' : ''}>Media</a>
@@ -120,7 +123,7 @@
 					<a
 						href={resolve(ROUTES.RESUME)}
 						class="block px-4 py-2 {isActive(ROUTES.RESUME) ? 'underline' : ''}"
-						onclick={() => (menuOpen = false)}>Resume</a
+						onclick={() => (menuOpen = false)}><Resume /></a
 					>
 				</li>
 				<li class="hover:bg-gray-100">
