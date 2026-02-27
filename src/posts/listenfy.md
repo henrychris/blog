@@ -9,7 +9,7 @@ published: true
 
 ## Backstory
 
-I was added to a Discord server sometime earlier this year by a couple of friends who are also software engineers. On Jan 22 2026, I saw this conversation in the #musics channel:
+I was added to a Discord server earlier this year by a couple of friends who are also software engineers. On Jan 22 2026, I saw this conversation in the #musics channel:
 ![](https://res.cloudinary.com/dit0zbles/image/upload/t_to_webp/v1772097462/someone_should_make_a_bot_hxao4m.webp "Ferb, I know what we're gonna do today!")
 
 I thought, _"Why the hell not? I should make a Discord bot for this."_ The core functionality was simple:
@@ -39,7 +39,7 @@ This endpoint accepts three query parameters, but we only care about two: `befor
 
 The response includes an array of items (named `items`), where each object within contains `played_at`: the exact date and time the track was played.
 
-I assumed you could use this to recursively fetch a user's listening history — like fetching all the tracks they had listened to during a week. By taking the earliest song in the items array, converting its timestamp to milliseconds, and passing it as `before`, I expected to get the next 50 songs played *before* that track.
+I assumed you could use this to recursively fetch a user's listening history — like fetching all the tracks they had listened to during a week. By taking the earliest song in the items array, converting its timestamp to milliseconds, and passing it as `before`, I expected to get the next 50 songs played _before_ that track.
 
 Instead, I received an empty array. It turns out, Spotify **only shows the last 50 songs a user listened to**. If you need more historical data than that? Well, sorry man.
 
@@ -106,13 +106,13 @@ var result = await spotifyService.GetRecentlyPlayedTracks(user, afterTimestampMi
 
 ### The Authentication Pivot
 
-Initially, the application used Spotify's standard [authorization code flow](https://developer.spotify.com/documentation/web-api/tutorials/code-flow). The application generated an auth URL, and the user simply had to click "Agree". 
+Initially, the application used Spotify's standard [authorization code flow](https://developer.spotify.com/documentation/web-api/tutorials/code-flow). The application generated an auth URL, and the user simply had to click "Agree".
 
-Then, Spotify released a devastating update to their developer portal. 
+Then, Spotify released a devastating update to their developer portal.
 
 Spotify limited developer applications to **five users**. FIVE. To get an extended quota, you had to be a registered organization with a minimum of 250k monthly active users. You can read more on the updates [here](https://developer.spotify.com/blog/2026-02-06-update-on-developer-access-and-platform-security).
 
-Since my primary audience was a group of developers in a Discord server, I decided to pivot. Using the [Authorization Code + PKCE flow](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow), users could create *their own* Spotify Developer applications and authorize using their own Client IDs.
+Since my primary audience was a group of developers in a Discord server, I decided to pivot. Using the [Authorization Code + PKCE flow](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow), users could create _their own_ Spotify Developer applications and authorize using their own Client IDs.
 
 I built a simple frontend (using Svelte!) to make the onboarding process as painless as possible:
 
@@ -184,7 +184,7 @@ The bot has been running for almost two weeks now. It does its job, sends the we
 
 If you want to self-host Listenfy for your own Discord server, the code is fully open-source. You can also add the bot from my [website](https://listenfy.henryihenacho.com).
 
-**Check out the repos here:** 
+**Check out the repos here:**
 
 - [Listenfy](https://github.com/henrychris/listenfy)
 - [Listenfy Web](https://github.com/henrychris/listenfy-web)

@@ -1953,19 +1953,22 @@ We had a long ass break.
 **August 22**
 
 - Implemented file system service.
-  - **Problem**: I changed tsconfig.json rootDir from "src" to "." to support tests, but it completely broke our app's file system paths. Email sending failed, static files became inaccessible, PDF generation crashed - basically anything using __dirname or hardcoded relative paths stopped working because the compiled output structure changed.
+  - **Problem**: I changed tsconfig.json rootDir from "src" to "." to support tests, but it completely broke our app's file system paths. Email sending failed, static files became inaccessible, PDF generation crashed - basically anything using \_\_dirname or hardcoded relative paths stopped working because the compiled output structure changed.
   - **Root Cause**:
     - Our codebase had scattered **dirname usage and hardcoded paths like path.join(**dirname, "../../../files/template.pug")
     - These paths worked in dev but broke in production builds
     - No centralized way to handle assets/templates/temp files
     - before, the output folder would look like this:
+
 ```
     dist/
     ├── app.js
     ├── main.js
     └── utils/
 ```
+
     - now it looks like this:
+
 ```
     dist/
     ├── src/

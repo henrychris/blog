@@ -47,7 +47,7 @@
 	<title>{pageTitle}</title>
 </svelte:head>
 
-<div class="flex h-full flex-col gap-7 p-7 mx-auto max-w-5xl">
+<div class="mx-auto flex h-full max-w-5xl flex-col gap-7 p-7">
 	<Header />
 
 	<main class="flex-grow">

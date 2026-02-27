@@ -14,16 +14,14 @@
 
 	<div class="flex flex-col gap-5 text-base">
 		<p>
-			I'm a product engineer. I love all things technology, literature, videogames, animanga and
-			movies. Sports too - football and F1.
+			I'm a backend engineer who cares about the product side of things — I like building features
+			real users interact with, not just infrastructure no one sees. My stack is TypeScript/Node and
+			C#/.NET. I also build in Svelte when I need to work on the frontend.
 		</p>
 		<p>
-			I'm currently figuring out my niche within the world of technology. Some choose databases,
-			others go with compilers - I have none, at the time of writing. My stack is Svelte & Sveltekit and Typescript or .NET.
-		</p>
-		<p>
-			You'll find the odd technical article here, some yapping about movies, a lot of music
-			recommendations and some old fiction I wrote back in 2022 (and earlier).
+			I love all things technology, literature, videogames, animanga and movies. Sports too -
+			football and F1. You'll find the odd technical article here, some yapping about movies, a lot
+			of music recommendations and some old fiction I wrote back in 2022 (and earlier).
 		</p>
 	</div>
 

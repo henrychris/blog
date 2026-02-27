@@ -17,7 +17,8 @@
 		},
 		{
 			title: 'Listenfy',
-			description: 'A Discord bot that tracks users listening stats on Spotify & sends weekly reports.',
+			description:
+				'A Discord bot that tracks users listening stats on Spotify & sends weekly reports.',
 			links: [{ label: 'Website', url: 'https://listenfy.henryihenacho.com' }]
 		}
 	];
