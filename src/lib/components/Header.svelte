@@ -4,7 +4,6 @@
 	import { resolve } from '$app/paths';
 	import { ROUTES, type Route } from '$lib/constants/routes';
 	import { IMAGES } from '$lib/constants/images';
-	import Resume from './Resume.svelte';
 
 	let menuOpen = $state(false);
 	let currentPath = $derived(page.url.pathname);
@@ -60,8 +59,13 @@
 			</a>
 		</li>
 		<li class="hover:underline">
-			<a href={resolve(ROUTES.RESUME)} class={isActive(ROUTES.RESUME) ? 'underline' : ''}>
-				<Resume />
+			<a
+				href="https://docs.google.com/document/d/e/2PACX-1vTS3fsjeXS3DoisMJQlAj0gv34_z8CcWXHtTv6lRaAz8zqbra-fFooQCFRcqX2I-z8LewH5j0HeZG0L/pub"
+				target="_blank"
+				rel="noopener noreferrer"
+				download="henry-ihenacho-resume.pdf"
+			>
+				Resume
 			</a>
 		</li>
 		<li class="hover:underline">
@@ -121,9 +125,12 @@
 				</li>
 				<li class="hover:bg-gray-100">
 					<a
-						href={resolve(ROUTES.RESUME)}
-						class="block px-4 py-2 {isActive(ROUTES.RESUME) ? 'underline' : ''}"
-						onclick={() => (menuOpen = false)}><Resume /></a
+						href="https://docs.google.com/document/d/e/2PACX-1vTS3fsjeXS3DoisMJQlAj0gv34_z8CcWXHtTv6lRaAz8zqbra-fFooQCFRcqX2I-z8LewH5j0HeZG0L/pub"
+						target="_blank"
+						rel="noopener noreferrer"
+						download="henry-ihenacho-resume.pdf"
+						class="block px-4 py-2"
+						onclick={() => (menuOpen = false)}>Resume</a
 					>
 				</li>
 				<li class="hover:bg-gray-100">

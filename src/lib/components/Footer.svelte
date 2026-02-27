@@ -30,6 +30,10 @@
 		{
 			text: 'Whatever happens, happens',
 			author: 'Spike, Cowboy Bebop'
+		},
+		{
+			text: "[What do you plan to do if this dream of yours doesn't work out?] That doesn't even enter my consciousness.",
+			author: 'Marty Mauser, Marty Supreme'
 		}
 	];
 	const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
