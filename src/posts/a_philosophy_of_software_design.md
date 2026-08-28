@@ -9,7 +9,7 @@ published: true
 
 ## Chapter 1 - It's All About Complexity
 
-The greatest limitation in writing software is the ability to understand the system being created. Complexity **will** increase over time as more features are added and modules start to depend on one another. The more complex a system, the harder it is to keep all relevant factors in ones mind while building it.Simpler designs help us build large, powerful systems before complexity becomes overwhelming.
+The greatest limitation in writing software is the ability to understand the system being created. Complexity **will** increase over time as more features are added and modules start to depend on one another. The more complex a system is, the harder it is to keep all relevant factors in one's mind while building it. Simpler designs help us build large, powerful systems before complexity becomes overwhelming.
 
 There are two general approaches to eliminating complexity:
 
@@ -19,10 +19,6 @@ There are two general approaches to eliminating complexity:
 Software is malleable and as such, is often developed incrementally. A small slice is designed, implemented and evaluated. Problems with the design are fixed, then a new set of features are designed, implemented and evaluated. Experience informs the new design and often makes it better.
 
 Since software is so malleable, design is never completed. As a developer, you must always be thinking of how to improve the design of software. Reducing complexity is the most important part of improving design. Since you must always be thinking of how to improve design, you must always be thinking about complexity.
-
-### How To Use This Book
-
-Use in conjunction with code reviews. Think about the concepts in this book apply to the code you read and its complexity.
 
 ## Chapter 2 - The Nature Of Complexity
 
@@ -65,8 +61,8 @@ One must adopt a zero tolerance policy to complexity. If every developer thinks 
 
 Mindset is important when designing software. There are two approaches you can take:
 
-1. Tactical: Focused on getting a feature out as quickly as possible, with little care for the best design. It is believed that a little complexity is OK. The future isn't really a concern here. To make things worse, future visits to features built this way require patches to get around design problems, which begets more complexity.
-2. Strategic Programming: Here, you must remember working code is not enough. The goal is a great design which also happens to work.
+1. **Tactical**: Focused on getting a feature out as quickly as possible, with little care for the best design. It is believed that a little complexity is OK and the future isn't a concern here. To make things worse, future visits to features built this way require patches to get around design problems, which begets more complexity.
+2. **Strategic**: Here, you must remember working code is not enough. The goal is a great design which also happens to work.
 
 Try a bunch of different designs, considering ways the system might need to be changed in the future, then choose the best one.
 Of course, you might discover mistakes in your design later on. Take the time to fix it, instead of patching it up.
@@ -79,9 +75,9 @@ However, when programming tactically, development eventually slows down as you p
 
 ### Startups and Investment
 
-Companies can succeed using either mindset. Facebook was known to break stuff and ship fast, and got a reputation for empowering their engineers. Google are known for their high quality and focus on a healthy codebase. Both are Uber successful, but a healthy codebase is a lot more fun to work on.
+Companies can succeed using either mindset. Facebook was known to break stuff and ship fast, and got a reputation for empowering their engineers. Google are known for their high quality and focus on a healthy codebase. Both are super successful, but a healthy codebase is a lot more fun to work on.
 
-The best way to lower development costs is to higher great engineers. However, they care deeply about good design, and if it is poor at your company - word will get7 out
+The best way to lower development costs is to higher great engineers. However, they care deeply about good design, and if it is poor at your company - word will get out.
 
 To conclude, both approaches work. However, tactical programming contributes to complexity - death by a thousand cuts. The best approach is where every engineer makes continuous small investments in good design.
 
@@ -95,35 +91,30 @@ A system is decomposed into small, mostly independent modules, which can be clas
 
 The goal is to minimise dependencies between modules. To do this, think of modules in two parts:
 
-- Interface: What a developer working in another module needs to know to use the current module
-- Implementation: This executes on the promises made by the interface. A developer working on module must understand it's interface and implementation - plus the interfacs of other modules it invokes.
+1. **Interface**: What a developer working in another module needs to know to use the current module
+2. **Implementation**: This executes on the promises made by the interface. A developer working on module must understand it's interface and implementation - plus the interfaces of other modules it invokes.
 
-The best modules have interfaces that are much simpler than the implementation. This is great, because:
-
-- Simple interfaces minimise the complexity the module imposes on the rest of the system
-- If the interface is simple, it means a lot can be changed about the module's implementation without changing the interface.
+The best modules have interfaces that are much simpler than the implementation. This is great, because simple interfaces minimise the complexity the module imposes on the rest of the system. If the interface is simple, it means a lot can be changed about the module's implementation without changing the interface.
 
 ### What's In An Interface?
 
 Interfaces contain two types of information:
 
-- Formal: Specified explicitly in the code, and can be checked by the programming language and compiler, e.g its method signatures
-- Informal: High level behaviour, how to use the model (methods to call first). This is specified in comments.
+1. **Formal**: Specified explicitly in the code, and can be checked by the programming language and compiler, e.g its method signatures
+2. **Informal**: High level behaviour, how to use the model (methods to call first). This is specified in comments.
 
 Any information that must be known by the user of a module is part of its interface. A clearly specified interface helps eliminate unknown unknowns.
 
 ### Abstractions
 
-An abstraction is a simplified view of an entity, which omits unimportant details. They make it easier to reason about complex things.
-
-All modules provide abstractions in the form of an interface. They hide what actually happens within the module.
+An abstraction is a simplified view of an entity, which omits unimportant details. They make it easier to reason about complex things. All modules provide abstractions in the form of an interface. They hide what actually happens within the module.
 
 An abstraction can be created wrongly if:
 
-- It contains too much unnecessary or unimportant information. This creates cognitive load as developers need to reason about more.
-- It misses important info. This creates obscurity as developers will not have the information they need to correctly use the abstraction.
+1. It contains too much unnecessary or unimportant information. This creates cognitive load as developers need to reason about more.
+2. It misses important info. This creates obscurity as developers will not have the information they need to correctly use the abstraction.
 
-The key to designing abstractions is to understand what is important, and to look for designs that minimize the amount of information that is important.
+The key to designing abstractions is to understand what is important, and to look for designs that minimise the amount of information that is important.
 
 ### Deep Modules
 
@@ -148,9 +139,7 @@ Behind this: PCI compliance, fraud detection, bank communication, currency conve
 
 ### Shallow Modules
 
-Here, the interface is relatively complex compared to the functionality it offers.
-
-The benefit they provide by not having to learn their internals, is negated by the cost of learning and using their interfaces.
+Here, the interface is relatively complex compared to the functionality it offers. The benefit they provide by not having to learn their internals, is negated by the cost of learning and using their interfaces.
 
 An example is the getter setter pattern, when we could directly access the fields instead.
 
@@ -174,16 +163,16 @@ public class UserProfile {
 
 Shallow methods generally have:
 
-- High interface complexity compared to what they do
-- Trivial implementations often 1-3 lines
-- No abstraction of complexity, they simply rename existing simple operations (cough, repository pattern, cough)
-- Learning cost exceed benefit
+1. High interface complexity compared to what they do
+2. Trivial implementations often 1-3 lines
+3. No abstraction of complexity, they simply rename existing simple operations (cough, repository pattern, cough)
+4. A learning cost that exceeds the benefit
 
 Either eliminate them, or give them enough functionality to justify the interface.
 
 ### Classitis
 
-A disease often encountered in Java, where (extremely) smaller classes are preferred over one deep class that provides all the functionality.
+A disease often encountered in Java, where smaller classes are preferred over one deep class that provides all the functionality.
 
 ```js
 // Classitis example - too many classes for simple operations
@@ -209,24 +198,24 @@ Information hiding is the most important technique for achieving **deep modules*
 
 ### Information Hiding
 
-Each module encapsulates knowledge within its implementation that is not included in it's interface, and thus, is hidden from the users of said module, reducing its complexity. The system is also easier to evolve, as any changes within the module do not require changes to its callers, as there are no dependencies between the caller and the hidden information.
+Each module encapsulates knowledge within its implementation that is not included in its interface, and thus, is hidden from the users of said module, reducing its complexity. The system is also easier to evolve, as any changes within the module do not require changes to its callers, as there are no dependencies between the caller and the hidden information.
 
-Note that simply marking a variable as private is not sufficient if the underlying design details are still exposed using public accessor methods.
+**Note**: simply marking a variable as private is not sufficient if the underlying design details are still exposed using public accessor methods.
 
 ### Information Leakage
 
 On the other hand, information leakage occurs when design decisions or internal implementation are reflected in or relied on by multiple modules. If these decisions are included within the module interface, it means there are dependencies between that information and the caller. If changes are needed in the future, the changes must be made both within the module, and everywhere it is used.
 
-If you notice leakage, ask yourself — “How can I reorganize these classes so that this particular piece of knowledge only affects a single class?”
+If you notice leakage, ask yourself — “How can I reorganise these classes so that this particular piece of knowledge only affects a single class?”
 
 There are two approaches to fixing leakage:
 
-- Merge the classes or modules
-- Create a new class the holds & hides that information. This only works if you can create a simple interface, else, you just move the leakage to the interface.
+1. Merge the classes or modules
+2. Create a new class the holds & hides that information. This only works if you can create a simple interface, else, you just move the leakage to the interface.
 
 ### Temporal Decomposition
 
-Temporal decomposition is a design structure that leads to information leakage. It is characterized by structuring the system based on the time order in which operations occur. Because design decisions often manifest themselves at several different times over the life of an application, following temporal decomposition means that the same piece of knowledge gets encoded in multiple places.
+Temporal decomposition is a design structure that leads to information leakage. It is characterised by structuring the system based on the time order in which operations occur. Because design decisions often manifest themselves at several different times over the life of an application, following temporal decomposition means that the same piece of knowledge gets encoded in multiple places.
 
 For instance, if you have an application that reads a file, modifies it, and then writes it out again, temporal decomposition would create one class to read the file and another to write the file. Both the reading and writing steps must possess knowledge about the file format, which is the definition of information leakage.
 
@@ -236,7 +225,7 @@ The recommended approach is to focus on the knowledge required for each task, no
 
 Information hiding can be applied within a class as well. The goal is to design the private methods within a class so that each method encapsulates some information or capability and hides it from the rest of the class.
 
-Specifically, you should also try to minimize the number of places where each instance variable is used.
+Specifically, you should also try to minimise the number of places where each instance variable is used.
 
 - Some variables might need wide access across the class.
 - However, if you can reduce the number of places a variable is used, you eliminate dependencies within the class and reduce its complexity.
@@ -292,7 +281,7 @@ Whenever you need to design a new software module, there's often a choice betwee
 
 The best approach is to implement modules in a **somewhat general-purpose** way. The interface should be general enough to support multiple use cases, and not be strictly tied to current needs. This leads to simpler and deeper module compared to special purpose designs, providing better information hiding and facilitating reuse.
 
-This generality ensures a cleaner separation between classes. For example, a general-purpose text class does not need to know the specifics of how a user interface handles a "backspace" key; those specialized details are encapsulated elsewhere.
+This generality ensures a cleaner separation between classes. For example, a general-purpose text class does not need to know the specifics of how a user interface handles a "backspace" key; those specialised details are encapsulated elsewhere.
 
 ### General v Special Purpose (Example)
 
@@ -317,7 +306,7 @@ If it's only used in one scenario, it is possibly too special purpose and should
 **Is this API easy to use for my current needs?**
 If you need to write a lot of additional code to use the module, it's probably a sign that the interface is too general.
 
-### Push specialization upwards (and downwards!)
+### Push specialisation upwards (and downwards!)
 
 - **Pushing Upwards**: This is the principle of separating general-purpose and special-purpose code. Lower layers should be general-purpose (like a Text class exposing generic insert and delete operations). Specialised features (like a text editor's backspace function) are then implemented upwards in the higher-level module that uses the general component, eliminating information leakage into the core logic.
 

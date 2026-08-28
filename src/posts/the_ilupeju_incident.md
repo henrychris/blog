@@ -51,13 +51,13 @@ The air was getting tense and I knew I had to manage the situation or it would g
 
 Now, I was both angry and confused. Who pokes a hand in another person's eye because they asked them to leave after their time ran out? Where the hell was the manager?
 
-Roller, one of my guys, had already realized who we were dealing with and decided to let them play. I acceded, though a part of me wanted to go scorched earth—cancel the whole thing, sit on the pitch and get a refund later.
+Roller, one of my guys, had already realised who we were dealing with and decided to let them play. I acceded, though a part of me wanted to go scorched earth—cancel the whole thing, sit on the pitch and get a refund later.
 
 They started their final game. I put a call through to Ibidapo to let him know the situation and to send me the pitch manager's phone number. I had some choice words for him. Ibidapo called back later, saying the manager wanted to speak to me and that "his car is behind the stands."
 
 Apparently, the manager had been there the whole time.
 
-I spoke to him. He said he’d been trying to call the police in case things got ugly—he even showed me the missed calls. But then he realized they were his people; area boys, "stakeholders" who act like they own the land.
+I spoke to him. He said he’d been trying to call the police in case things got ugly—he even showed me the missed calls. But then he realised they were his people; area boys, "stakeholders" who act like they own the land.
 
 He felt he didn't have a solution other than letting them play both games. This would have meant waiting till 6 p.m before we started, and by 6.30 p.m it would be dark and hard to see. I told him and their representative in the grey kit that they had to be out by 5.30 p.m, and not a second later, which we all agreed to.
 
@@ -65,7 +65,7 @@ Throughout this, one of the _agberos_ had his arm wrapped around my shoulder. I 
 
 At 5.30, they finished their match and fucked off. On his way out, the eye-poker mumbled an apology that sounded more like telling me to go fuck myself. It's not like I needed an apology anyway, it's worth nothing in the market.
 
-I doubt this will be my last time dealing with a mob. There's no point in focusing on whether I was right or not, as it's possible to be right and hospitalized. I happen to like my face — you would too — and do not want it rearranged by some drug impaired maniac.
+I doubt this will be my last time dealing with a mob. There's no point in focusing on whether I was right or not, as it's possible to be right and hospitalised. I happen to like my face — you would too — and do not want it rearranged by some drug impaired maniac.
 
 1. Show them "respect". Talk to them, act like you care about their words. Politely state that they can go fuck themselves.
 
