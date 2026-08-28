@@ -2,7 +2,9 @@
 	import { formatDate } from '$lib/utils';
 	import type { Post } from '$lib/types';
 	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 	import { ROUTES } from '$lib/constants/routes';
+	import { onMount } from 'svelte';
 
 	const { data } = $props();
 	let posts: Post[] = data.posts;
@@ -10,6 +12,10 @@
 	const POSTS_PER_PAGE = 10;
 	let currentPage = $state(1);
 	let searchQuery = $state('');
+
+	onMount(() => {
+		searchQuery = page.url.searchParams.get('search') ?? '';
+	});
 
 	let filteredPosts = $derived.by(() => {
 		if (!searchQuery.trim()) {

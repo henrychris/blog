@@ -6,12 +6,12 @@
 	import { IMAGES } from '$lib/constants/images';
 
 	let menuOpen = $state(false);
-	let currentPath = $derived(page.url.pathname);
+	let currentPath = $derived(page.url.pathname.toString());
 
 	const resolvedHome = $derived(resolve(ROUTES.HOME));
-	const resolvedResume = $derived(resolve(ROUTES.RESUME));
+	const resolvedResume = $derived(ROUTES.RESUME);
 
-	function isActive(routePath: Route): boolean {
+	function isActive(routePath: Exclude<Route, '/resume'>): boolean {
 		const resolvedPath = resolve(routePath);
 		if (routePath === ROUTES.HOME) {
 			return currentPath === resolvedPath || currentPath === resolvedPath + '/';

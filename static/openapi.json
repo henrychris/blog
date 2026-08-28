@@ -1,0 +1,9 @@
+{
+	"openapi": "3.1.0",
+	"info": {
+		"title": "henryihenacho.com public website",
+		"version": "1.0.0",
+		"description": "The website is public and read-only; it exposes no authenticated API operations."
+	},
+	"paths": {}
+}

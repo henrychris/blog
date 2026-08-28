@@ -1,5 +1,4 @@
 import type { Post } from '$lib/types';
-import type { EntryGenerator } from './[slug]/$types';
 
 async function loadPosts() {
 	let posts: Post[] = [];
@@ -35,8 +34,3 @@ export async function load() {
 		}
 	};
 }
-
-export const entries: EntryGenerator = async () => {
-	const posts = await loadPosts();
-	return posts.map((post) => ({ slug: post.slug }));
-};
